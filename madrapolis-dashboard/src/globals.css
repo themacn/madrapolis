@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* globals.css */
+.map-tiles-sepia {
+  filter: sepia(0.8) brightness(0.95);
+}
+
+.leaflet-container {
+  background: #f0e6d3;
+}
+
+.region-highlight {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 0.8; }
+  100% { opacity: 0.6; }
+}
+const responsiveClasses = `
+  grid grid-cols-1 md:grid-cols-[250px_1fr_300px] 
+  h-screen bg-gray-900 
+  overflow-hidden
+`;
